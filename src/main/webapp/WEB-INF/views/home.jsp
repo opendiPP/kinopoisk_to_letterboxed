@@ -9,6 +9,7 @@
 <title>メニュー</title>
 <link href="css/commons.css" rel="stylesheet">
 <link href="css/home.css" rel="stylesheet">
+<link href="css/header.css" rel="stylesheet">
 <link
 	href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
 	rel="stylesheet">
@@ -41,7 +42,7 @@
 									<img id="iconAdd" class="image_circle" src="${user.iconPath}">
 								</a> ${user.name}
 							</label>
-							<button type="button" onclick="location.href='login'"
+							<button type="button" onclick="location.href='logout'"
 								class="logout_btn">ログアウト</button>
 						</c:when>
 					</c:choose>
@@ -61,8 +62,9 @@
 				<input type="text" size="25" name="keyword" id="keyword"
 					placeholder="キーワード検索"> <input type="submit" value="&#xf002">
 			</div>
+			<a href="userSearch">ユーザー</a>
 			<input type="button" value="ユーザー"> 
-			<input type="button" value="イラスト"> <br> <br>
+			<input type="button" value="イラスト" style="background-color: yellow;"> <br> <br>
 
 			<div>
 				<label>検索対象：</label> 
